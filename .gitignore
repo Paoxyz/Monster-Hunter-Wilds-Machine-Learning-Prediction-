@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+~$*
+.ipynb_checkpoints/
+Garcia_Samson_Gula_Casiraya_FINALREQ/
+Garcia_Samson_Gula_Casiraya_FINALREQ*.zip
